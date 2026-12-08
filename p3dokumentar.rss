@@ -3,7 +3,7 @@
   <channel>
     <itunes:new-feed-url>https://api.sr.se/api/rss/pod/3966</itunes:new-feed-url>
     <atom:link href="https://api.sr.se/api/rss/pod/3966" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 19:50:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:12:57 GMT</lastBuildDate>
     <image>
       <title>P3 Dokumentär</title>
       <link>https://sverigesradio.se/p3dokumentar</link>
@@ -267,15 +267,6 @@ Ansvarig utgivare: Caroline Lagergren]]></description>
             <pubDate>Thu, 25 Dec 2025 05:00:00 GMT</pubDate>
             <itunes:image href="https://static-cdn.sr.se/images/2519/e36b2565-c2f7-41eb-9e05-4db86d3c0f9f.png?preset=api-itunes-presentation-image"/>
             <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2025/12/p3_dokumentar_ny_rhundradets_konstforfalsk_20251223_0330362137.mp3" length="4654" type="audio/mpeg" />
-            </item>
-            <item>
-            <title>Ny: Mordet på journalisten Kim Wall</title>
-            <description>Uppfinnaren Peter Madsen bjuder med journalisten Kim Wall på en tur i sin egenbyggda ubåt. Hon ska göra en intervju men kommer aldrig hem.</description>
-            <link>https://www.sverigesradio.se/avsnitt/2702250</link>
-            <guid isPermaLink="false">rss:sr.se/pod/eid/2702250</guid>
-            <pubDate>Thu, 11 Dec 2025 05:00:00 GMT</pubDate>
-            <itunes:image href="https://static-cdn.sr.se/images/2519/9f01e536-108e-41f6-b22e-c9e0e8bb7d76.png?preset=api-itunes-presentation-image"/>
-            <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2025/12/p3_dokumentar_ny_mordet_pa_journalisten_kim_20251211_1413177709.mp3" length="5700" type="audio/mpeg" />
             </item>
 </channel>
 </rss>
