@@ -3,7 +3,7 @@
   <channel>
     <itunes:new-feed-url>https://api.sr.se/api/rss/pod/3966</itunes:new-feed-url>
     <atom:link href="https://api.sr.se/api/rss/pod/3966" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 02:20:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:14:07 GMT</lastBuildDate>
     <image>
       <title>P3 Dokumentär</title>
       <link>https://sverigesradio.se/p3dokumentar</link>
@@ -25,6 +25,15 @@ Ansvarig utgivare: Caroline Lagergren]]></description>
     <language>sv</language>
     <copyright>Copyright Sveriges Radio 2023. All rights reserved.</copyright>
     <media:restriction type="country" relationship="allow">be bg cy dk ee fi fr gr ie it hr lv lt lu mt nl pl pt ro sk si es se cz de hu at is li no</media:restriction>
+            <item>
+            <title>Ny: Terrorspionen Samsam</title>
+            <description>En dansk kille anklagas för att vara IS-terrorist. Själv hävdar han att han arbetat som hemlig agent för Danmarks underrättelsetjänst.</description>
+            <link>https://www.sverigesradio.se/avsnitt/2894056</link>
+            <guid isPermaLink="false">rss:sr.se/pod/eid/2894056</guid>
+            <pubDate>Thu, 10 Dec 2026 05:00:00 GMT</pubDate>
+            <itunes:image href="https://static-cdn.sr.se/images/2519/c863c0ed-dcd9-4ccf-b577-4604fe071505.jpg?preset=api-itunes-presentation-image"/>
+            <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/12/p3_dokumentar_ny_terrorspionen_samsam_20261209_1445409784.mp3" length="4986" type="audio/mpeg" />
+            </item>
             <item>
             <title>Ny: Flygkraschen i Anderna</title>
             <description>Ett plan med ett uruguayanskt rugbylag kraschar i Anderna. Chansen att överleva är minimal. För att inte svälta ihjäl tvingas de äta sina döda vänner.</description>
